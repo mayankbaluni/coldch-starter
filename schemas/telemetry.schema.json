@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Telemetry",
+  "type": "object",
+  "properties": {
+    "device_id": {
+      "type": "string"
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lat": {
+      "type": "number"
+    },
+    "lon": {
+      "type": "number"
+    },
+    "temp_c": {
+      "type": "number"
+    },
+    "humidity": {
+      "type": "number"
+    },
+    "battery_v": {
+      "type": "number"
+    },
+    "door_open": {
+      "type": "boolean"
+    },
+    "meta": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "device_id",
+    "ts",
+    "lat",
+    "lon"
+  ]
+}
